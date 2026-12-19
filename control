@@ -1,0 +1,8 @@
+Package: com.islandcraft.probe
+Name: IslandProbe
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Depends: mobilesubstrate, firmware (>= 15.0)
+Maintainer: tu134186
+Author: tu134186
+Description: Read-only diagnostic probe for Dynamic Island view hierarchy on iOS 16.5. Dumps class existence and view tree to a log file. Makes no changes to the system.

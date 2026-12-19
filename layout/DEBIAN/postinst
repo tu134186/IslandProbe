@@ -1,0 +1,6 @@
+#!/bin/bash
+# 安装后自动 respring，让注入的探针在 SpringBoard 启动时自动运行
+if [ "$1" = "configure" ]; then
+    sbreload >/dev/null 2>&1 || killall -HUP SpringBoard >/dev/null 2>&1 || true
+fi
+exit 0
