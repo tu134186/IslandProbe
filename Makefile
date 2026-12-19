@@ -5,6 +5,6 @@ include $(THEOS)/makefiles/common.mk
 
 TWEAK_NAME = IslandProbe
 IslandProbe_FILES = Tweak.xm
-IslandProbe_CFLAGS = -fobjc-arc
+IslandProbe_CFLAGS = -fobjc-arc -Wno-deprecated-declarations
 
 include $(THEOS_MAKE_PATH)/tweak.mk
